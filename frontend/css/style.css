@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #f6f2f5;
+    min-height: 100vh;
+    color: #2f2f2f;
+}
+
+/* ---------------- MAIN PAGE ---------------- */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #7b4f6b;
+}
+
+.hero-text p {
+    margin: 15px 0 30px;
+    font-size: 16px;
+    color: #555;
+}
+
+.btn-group {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 30px;
+    background-color: #7b4f6b;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #633e56;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #7b4f6b;
+    border: 2px solid #e1c699;
+}
+
+.btn-outline:hover {
+    background-color: #e1c699;
+    color: #2f2f2f;
+}
+
+/* Feature Boxes */
+.hero-boxes {
+    display: grid;
+    grid-template-columns: repeat(2, 220px);
+    gap: 20px;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.box h3 {
+    color: #7b4f6b;
+    margin-bottom: 8px;
+}
+
+.box p {
+    font-size: 14px;
+    color: #444;
+}
+
+/* ---------------- LOGIN & SIGNUP ---------------- */
+.container {
+    width: 350px;
+    background-color: white;
+    margin: 120px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #7b4f6b;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 11px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #e1c699;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #7b4f6b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    background-color: #633e56;
+}
+
+/* Links */
+a {
+    color: #e1c699;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* ---------------- APPOINTMENT PAGE ---------------- */
+.page-header {
+    text-align: center;
+    padding: 80px 20px 20px;
+}
+
+.page-header h1 {
+    color: #7b4f6b;
+    font-size: 36px;
+}
+
+.page-header p {
+    color: #555;
+    margin-top: 8px;
+}
+
+.appointment-layout {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* Left panel */
+.info-panel {
+    background-color: white;
+    border-left: 6px solid #e1c699;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.info-title {
+    color: #7b4f6b;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.info-desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Benefits */
+.benefit-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 15px;
+    margin-bottom: 25px;
+}
+
+.benefit-item {
+    background-color: #f6f2f5;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.stat-card {
+    flex: 1;
+    background-color: #f6f2f5;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-card h4 {
+    color: #7b4f6b;
+    font-size: 18px;
+}
+
+.stat-card span {
+    font-size: 12px;
+    color: #555;
+}
+
+/* Right panel */
+.booking-panel {
+    background-color: white;
+    padding: 100px;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* Fields */
+.booking-field {
+    margin-bottom: 22px;
+}
+
+.booking-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.booking-field input {
+    width: 100%;
+    padding: 11px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.booking-field input:focus {
+    border-color: #e1c699;
+}
+
+/* Appointment button */
+.book-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #7b4f6b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background-color: #633e56;
+}
+
+/* Back link */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #e1c699;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "smart-appointment-system",
+  "version": "1.0.0",
+  "description": "Smart Appointment Booking System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "author": "Student",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5"
+  }
+}
