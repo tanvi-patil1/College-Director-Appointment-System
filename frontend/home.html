@@ -5,19 +5,39 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-logo">Smart Appointment</div>
+
+    <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+    </ul>
+</nav>
 
 <div class="container">
-    <h2>Book Appointment</h2>
+    <h2>Book Director Appointment</h2>
 
-    <input id="service" placeholder="Service ">
+    <input id="name" placeholder="Your Name">
+    <input id="email" placeholder="Email">
+
+    <select id="role">
+        <option>Student</option>
+        <option>Teacher</option>
+        <option>Parent</option>
+        <option>Staff</option>
+        <option>Visitor</option>
+        <option>Other</option>
+    </select>
+
+    <input id="purpose" placeholder="Purpose of Meeting">
     <input id="date" type="date">
     <input id="time" type="time">
 
-    <button onclick="book()">Book Appointment</button>
+    <button onclick="book()">Request Appointment</button>
 
-    <p>
-        <a href="main.html">Back to Home</a>
-    </p>
+    <p><a href="main.html">Back to Home</a></p>
 </div>
 
 <script src="js/script.js"></script>
